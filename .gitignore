@@ -5,3 +5,4 @@ __pycache__/
 .pytest_cache/
 PROGRESS.md
 data/pairs_v2.json
+data/pairs_v3.json

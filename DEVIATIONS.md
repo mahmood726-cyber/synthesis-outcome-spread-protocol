@@ -17,3 +17,11 @@ choosing the latest row; Bayesian and repeated-measures model estimates excluded
 
 **Reporting.** The frozen results stay the pre-specified results. The revised ones are reported beside them. A new sample
 of 80 rows (seed "n4-2026-12-r2") is needed to judge the revised extraction, because the first sample informed the fix.
+
+## 2. Further extraction fixes and post hoc analyses (17 December 2026)
+**Trigger.** An AI review judged that the revised extraction still exceeded the limit of 4 wrong rows in 80.
+**Changes** (`code/extract_v3.py`, committed before it was run): where a measure has rows naming a change, only those are
+used; where it has a baseline row, its other rows are levels; "shift" outcomes are changes; means described as adjusted
+for baseline are excluded; "before treatment" values are excluded.
+**Post hoc analyses** (`code/posthoc.py`), requested by the review after it had computed some of them: CV ratio on
+absolute mean change; SD ratio at equal means; subsets by observed standardised difference.
