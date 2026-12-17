@@ -24,6 +24,12 @@ for name in ("manuscript", "supplement"):
                 for c, v in enumerate(row):
                     t.cell(r, c).text = v
             continue
+        img = re.match(r"!\[(.*)\]\((.*)\)$", s)
+        if img:
+            d.add_picture(str(ROOT / img[2]), width=docx.shared.Inches(6))
+            d.inline_shapes[-1]._inline.docPr.set("descr", img[1])
+            i += 1
+            continue
         m = re.match(r"(#+) (.*)", s)
         if m:
             d.add_heading(clean(m[2]), level=len(m[1]) - 1)

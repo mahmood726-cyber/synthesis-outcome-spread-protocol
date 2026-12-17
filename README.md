@@ -3,14 +3,13 @@
 **Status, 17 December 2026: unreviewed draft. Not peer reviewed. No person has checked the data extraction.**
 An AI system (Claude, Anthropic) designed, ran and wrote this study. Author details are not yet filled in.
 
-**Do not cite the conclusion for change-from-baseline outcomes.** An AI review on 17 December 2026 found that it depends on
-the scale of comparison: scaled by the mean change (a post hoc check, not yet reproduced by the authors) treatment groups
-show less spread, not the same. It also judged that the revised extraction still exceeds the planned error limit.
-A revision is pending.
+**Provisional: do not cite.** The automated extraction failed the planned error limit in all three versions (latest AI check:
+9 of 80 rows wrong, limit 4; `results/ai_check_v3.md`), and no person has checked it. For change from baseline there is no
+single answer: absolute spread was similar or slightly higher under treatment, spread relative to the mean change lower.
 
 - `PROTOCOL.md`, `FREEZE.md`: plan, deposited before any treatment-placebo comparison (tag `v1.0`).
 - `DEVIATIONS.md`: the frozen extraction rules failed the planned error limit and were revised after results were seen.
 - `manuscript.md` / `.docx`, `supplement.md` / `.docx`: draft paper.
-- `results/`: planned results (`results.json`), revised results (`results_v2.json`), the AI pre-check, and the rows for
-  the human check (`human_check_80_v2.csv`).
+- `results/`: planned results (`results.json`), revisions (`results_v2.json`, latest `results_v3.json`), post hoc analyses
+  (`posthoc.json`), the AI checks, and the latest rows for a human check (`human_check_80_v3.csv`).
 - Raw data are not included; `data/manifest.json` gives the query and file hashes.

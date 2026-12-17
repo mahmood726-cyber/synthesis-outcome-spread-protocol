@@ -1,0 +1,81 @@
+nct,outcome_index,outcome,row,unit,value_type,role,group,n,mean,sd,dispersion_as_posted
+NCT01821560,0,Cigarettes Smoked Per Day,Scan Day 2,Cigarettes per day,final,treatment,Baclofen,22,7.76,5.159457335805773,SE converted to SD
+NCT00489307,0,Functional Assessment of Chronic Illness Therapy - Fatigue (FACIT-F) Subscale Scores,',score on a scale,change,placebo,(Control Group) Placebo,41,3.1,9.59,SD
+NCT02037061,0,Postoperative Gluteal Pain,Mean gluteal pain in immediate post op,units on a scale,final,treatment,Bupivacaine,24,4.0,2.9,SD
+NCT02226367,0,Change in Penn Alcohol Craving Scale Score,',units on a scale,change,treatment,Prazosin Hydrochloride,46,7.4,27.807552930813596,SE converted to SD
+NCT01423617,0,Change in Mean Body Weight (kg),',kg,change,placebo,Placebo,45,-0.56,2.45,SD
+NCT03825042,0,Change in Trail Making Test (TMT) B Between Baseline and End of Treatment,',seconds,change,placebo,Placebo,40,3.46,13.08,SD
+NCT03271151,0,Opioid Use,',Oral Morphine Equivalent (mg),final,treatment,"Duloxetine (""Cymbalta"")",78,288.0,226.0,SD
+NCT00485589,0,Change From Baseline in the Modified Total Sharp Score (mTSS) at Week 52,',Units on a scale,change,treatment,Ocrelizumab 500 mg,194,0.27,2.908,SD
+NCT02017444,0,Intracranial Pressure,',cmCSF,change,placebo,Placebo,12,-0.3,5.9,SD
+NCT00876343,0,Mean Change in Montgomery-Asberg Depression Rating Scale (MADRS) Total Score,',Rating score,change,treatment,Fixed Dose Group of Aripiprazole,197,-10.5,8.42140130857092,SE converted to SD
+NCT00613938,0,Sum of Pain Intensity Difference Over 48 Hours (SPID48),',Scores on a scale,final,treatment,Tapentadol 75mg Fixed Dose,278,143.7,96.52,SD
+NCT00385515,0,Duration of Ulcerative Oral Mucositis,',Days,final,treatment,SNX-1012,44,2.3,3.04,SD
+NCT01802151,0,Evaluation of the Effect of B. Subtilis R0179 on Wellness Questionnaires for GI Distress,Daily Questionnaire (GI Distress) Week 6,units on a scale,final,treatment,B. Subtilis R0179 (0.1 Billion CFU),21,0.3,0.458257569495584,SE converted to SD
+NCT00233103,3,Depression at End of Treatment,',units on a scale,final,treatment,Sertraline,22,13.7,9.7,SD
+NCT05868577,0,Visual Analog Scale Score - General Heel Tenderness,',score on a scale,final,placebo,Local Anesthetic (LA)/Saline Injection,20,47.5,17.7,SD
+NCT02638337,3,Change From Baseline in the Severity of Self-reported Most Bothersome Symptom (MBS) of Vaginal Dryness at Week 12,',units on a scale,change,treatment,Ospemifene,313,-1.29,1.01,SD
+NCT01323192,0,Change From Baseline to Endpoint in the Diagnostic and Statistical Manual of Mental Disorders (DSM-IV) Total Attention Deficit-Hyperactivity Disorder (ADHD) Symptoms Scores of Conners' Adult ADHD Rating Scale - Observer Screening Version (CAARS-O: SV),',Scores on a scale,change,treatment,JNS001,143,-12.5,9.27,SD
+NCT00947882,0,Mean Change in International Prostate Symptom Score (IPSS),',percentage change from baseline,change,treatment,Degarelix 30 mg,102,-5.88,5.97,SD
+NCT01632215,0,Pain Intensity,',units on a scale,final,treatment,"Preoperative Gabapentine,",18,0.3,0.8,SD
+NCT02805907,0,Asthma Control Measured With Asthma Control Test (ACT),',units on a scale,final,treatment,Intervention Group (IG),53,20.49,4.13,SD
+NCT00717769,1,Mean Change in Eczema Area and Severity Index (EASI) Score From Baseline to Each Visit Following Treatment With SUN13834 or Placebo in Adult Participants With Atopic Dermatitis,Day 29: Change from Baseline,units on a scale,change,treatment,SUN13834 50 mg Tid,119,-6.7,6.82,SD
+NCT00689793,0,"Level of Fatigue Before and After Iron Treatment/Placebo, Using a 10 Point Visual Analogue Scale.",',centimeter,final,placebo,Placebo,71,3.5,2.5,SD
+NCT00870467,0,Change From Baseline in Modified Total Sharp X-Ray Score at Week 26,',units on a scale,change,placebo,DB Placebo,128,2.4,3.2,SD
+NCT00257894,0,Total Score on Questionnaire of Smoking Urges,',units on a scale,final,placebo,Placebo Condition,11,5.3,2.3,SD
+NCT02499497,0,Change in Sexual Activity Score of Psychosexual Daily Questionnaire (PDQ-4),',units on a scale,change,treatment,LY2452473 Dose 2,35,-0.02,1.3015375522819155,SE converted to SD
+NCT00546910,0,"Change From Baseline Computer-based Continuous Performance Test (cb- CPT; Qbtech AB, Sweden), Variable: Hyperactivity (Includes Time Active [TA], Distance [DIS], Area [AR], Microevents [ME], Motion Simplicity [MS]) Q-scores At Week 8",W8 Change: TA- Morning,Q-scores,change,placebo,Placebo,62,0.06,0.84,SD
+NCT01335932,0,Serum IL-6 Level,',pg/mL,change,treatment,IV Ganciclovir,84,-0.79,0.65,SD
+NCT01689779,0,"Percent (%) Change in 25(OH)D 5 Days Following Supplementation With 100,000 IU Cholecalciferol",',percent change in 25(OH)D,change,placebo,Sugar Pill,32,-2.0,4.0,SD
+NCT02790788,0,Early Postresuscitation Arterial Blood Pressure (mmHg) Measured Through Institution of Invasive Intra-arterial Pressure Monitoring (as Feasible).,',mmHg,final,treatment,Steroids Group,46,78.4,21.3,SD
+NCT01227265,0,"Change From Baseline in Average ""Off"" Time (Hours Per Day) at Week 12",',hours per day,change,placebo,Placebo,158,-0.8,2.3882629670955415,SE converted to SD
+NCT04469270,0,Efficacy of Engensis Compared to Placebo Painful Diabetic Peripheral Neuropathy in Feet and Lower Legs Comparing Average Daily Pain Score From Day 0 Visit to Day 180 Visit on Brief Pain Inventory for Participants With Diabetic Peripheral Neuropathy,',score on a scale,change,treatment,Engensis,79,-2.03,2.02,SD
+NCT01393457,0,Cocaine Use Based on Urine Drug Screening,',number of negative drug screens,final,treatment,Ldopa,31,22.3,28.0,SD
+NCT02432040,0,Mean Gross Change in Psoriasis Area and Severity Index (PASI) Scores From Baseline to the End of 6 Months,',units on a scale,change,treatment,Atorvastatin,11,-2.15,2.17,SD
+NCT00486044,0,Change in Cerebrospinal Fluid (CSF) Beta-amyloid-42,',ng/L,change,placebo,Placebo,45,-3.1,38.2,SD
+NCT04529980,0,Length of Hospital Stay,',hours,final,placebo,Placebo Control Group,40,131.69,74.27,SD
+NCT01892007,0,Visual Letter Monitoring Task,(VLM 2 second) 7 weeks,score on a scale,final,placebo,"Active Control: Cogmed RM (Non-adaptive, Placebo)",30,8.93,1.55,SD
+NCT02739542,0,The Time From Randomization to the First Demyelinating Event (Acute or Development of an Initial Symptom Resulting in a Progressive Clinical Course),',weeks,final,placebo,Placebo,43,77.81,32.19,SD
+NCT01612494,0,Change in Pain,',units on a scale,change,placebo,Normal Saline,21,1.14,1.5,SD
+NCT00455520,0,Change From Baseline (at Randomization) in Average Pain Intensity on an 11-point Numerical Rating Scale (NRS) Over the Last Week of the Double-blind Maintenance Period at Week 12,',scores on a scale,change,placebo,Placebo,192,1.3,2.41,SD
+NCT00708201,0,Mean Time to Achieve GI2 Analyzed by Kaplan-Meier (KM) Estimates and Cox Proportional Hazards (PH) Model,',Hours,final,placebo,Placebo,134,164.2,64.36165317951365,SE converted to SD
+NCT01765296,0,Change in WOMAC-Pain Subscale,Change From Baseline,units on a scale,change,placebo,Placebo,71,-2.5,6.73,SD
+NCT01154985,2,Alanine Transaminase (ALT) Levels,',U/L,change,placebo,Placebo,55,-19.1,4.79,SD
+NCT00895193,1,Time to Flushing,',minutes,final,placebo,Placebo Comparator,25,58.1,66.2,SD
+NCT00932022,0,Percent Change From Baseline in Urinary Urgency Incontinence (UUI),',Percent change,change,placebo,Placebo,49,57.8,275.3,SD
+NCT00761930,0,Dental Plaque,',Units on a scale,final,placebo,A- Placebo Comparator,34,2.273,0.328,SD
+NCT00334737,1,Composite Cognitive Score at 18-22 Months Corrected Age,',BSID III compositie cognitive score,final,treatment,Darbepoetin 10 Mics/kg/Week x 10 Weeks or Until 35 Completed w,27,96.2,7.2,SD
+NCT02006576,0,"Will Ibuprofen, 600 mg Three Times Daily, Decrease PGE Concentration in the Alveolar Portion of BAL Fluid in Subjects With Emphysema in Comparison to Placebo?",',Change in ng/ml,change,treatment,"COPD, Ibuprofen",15,-0.156,0.455,SD
+NCT00826202,2,Scale of Prodromal Symptoms (SOPS) Negative Scale,',SOPS negative final score,final,placebo,Placebo,20,11.3,1.2,SD
+NCT01887327,0,Total Serum Bilirubin (mg/dL),48 hours post-treatment,mg/dL,final,placebo,Placebo,30,11.67,2.337,SD
+NCT02960204,0,Mean Change in Hepatic Venous Pressure Gradient (HVPG),',mmHg,change,placebo,Matching Placebo,64,-0.18,3.028,SD
+NCT05023278,0,Total Opioid Consumption on Postoperative Day 1,',mg MME,final,treatment,Venlafaxine,39,23.6,20.44,SD
+NCT00664560,0,Change in Western Ontario and McMaster Universities (WOMAC) Pain Questionnaire Subscore From Baseline,',mm,change,placebo,(Placebo Twice Daily),108,-34.0,25.3,SD
+NCT01190085,0,Alcohol Visual Analogue Scale (A-VAS),',units on a scale,final,treatment,Ghrelin (3 Microg/kg),14,2.66,2.19,SD
+NCT00254462,0,Change in ADHD-IV Rating Scale Total Score,',units on a scale,change,placebo,Placebo,49,-5.8,8.4,SE converted to SD
+NCT03180957,0,Early Disease: Nodule Hardness at 12 Months,',Durometer Arbitrary Units (AU),final,placebo,Placebo,54,61.2,9.8,SD
+NCT01406015,0,Change From Baseline in Post-ischemic Dilatation,Change from Baseline at Week 6,percent dilalation,change,placebo,Placebo,16,-2.0,4.7,SD
+NCT05593770,0,Oxygen Free Days Through Day 28,',days,final,treatment,Fostamatinib,199,13.4,12.4,SD
+NCT01877551,0,Glucose Uptake,',change in glucose infusion rate (ml/hr),change,placebo,Placebo,13,8.0,25.238858928247925,SE converted to SD
+NCT02616523,0,Consumption of Fentanyl,',mg,final,placebo,Placebo,20,58.0,21.0,SD
+NCT04267926,0,Modified Fatigue Inventory Scale (MFIS),Week 13,units on a scale,final,treatment,20mg of MitoQ,15,48.7,10.844353369380768,SE converted to SD
+NCT00747214,0,Change in CRP From Baseline to Day 42,',percentage change from baseline,change,placebo,Placebo Plus DMARD Therapy,27,9.6,74.15,SD
+NCT04244253,0,Mean Change From Baseline in Montgomery-Åsberg Depression Rating Scale (MADRS) Total Score at Week 6 of the Double-blind Treatment Period,6Week,Units on a scale,change,placebo,Placebo,109,-9.5,8.35224520712844,SE converted to SD
+NCT02261974,0,Mean Change From Baseline in Female Sexual Function Index (FSFI) Total Score,',Units on a Scale,change,treatment,Active Viveve Treatment,108,4.16,4.988306325798367,SE converted to SD
+NCT02432456,0,Visual Analog Numeric Pain Score,Adult,score on a scale,final,treatment,Ketamine Infusion,45,5.7,2.1,SD
+NCT02445326,0,Ocular Itching Post-CAC (Conjunctival Allergen Challenge) at Visit 6,',units on a scale,final,treatment,OTX-DP,35,1.68,1.032,SD
+NCT02006160,0,Symbol Digit Modalities Test,Week 12,score on a scale,final,treatment,Treatment,45,45.05,11.09,SD
+NCT01847092,0,Changes in Urine Albumin to Creatinine Ratio (UACR),',mg/g,change,placebo,Placebo,77,104.8,668.0,SD
+NCT04310423,1,Change in Negative Mood,One Hour Post-Baseline,score on a scale,final,treatment,Endotoxin,10,0.9,1.3597793938724032,SE converted to SD
+NCT05160532,0,Change in Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) Total Score,Week 16,score on a scale,final,placebo,Four Injections of Placebo,10,24.9,14.0,SD
+NCT06182631,0,Pain Score Based on Wong-Baker Pain Scale During IV Placement With Buzzy Bee or Vapocoolent,Post-intervention,units on a scale,final,placebo,Placebo,58,4.57,3.43,SD
+NCT04362501,0,Sino-Nasal Outcome Test (SNOT-22),',units on a scale,final,placebo,Placebo Group,17,27.1,23.0893915034589,SE converted to SD
+NCT01698320,6,Change From Baseline in Blood Pressure Measurements to Week 12 and Week 52,"Systolic BP Week 52 (n=159, 155)",mmHg,change,placebo,Placebo MDPI-Albuterol MDPI,170,-0.4,11.54,SD
+NCT01119963,0,Gestational Age at Delivery,',weeks.,final,placebo,Placebo,77,29.5,2.74,SD
+NCT01853553,0,Change From Baseline in Flow Mediated Dilation at 6 Months.,',Percent change.,change,placebo,Sugar Pill,32,-0.4,4.7,SD
+NCT00527605,0,Percent Change From Baseline in the Prostate Volume at Month 6,',percent change in volume,change,treatment,Dutasteride 0.5 mg,114,-17.0,21.41,SD
+NCT03645421,0,Mean Change From Baseline in 24-Hour Heart Rate at Days 20 and 48,Day 48,beats/minute,change,placebo,Placebo,15,-0.25,7.24,SD
+NCT01276223,0,Mean Change From Baseline (Week 0) in Visual Analog Scale (VAS) Global Ocular Discomfort Score Over 4 Weeks,Change from Baseline to Week 4,units on a scale,change,treatment,Durezol,107,-6.2,15.1,SD
+NCT00105521,0,Change From Baseline in Diary-Based On-Time Without Dyskinesia at Week 12,',hours/day,change,placebo,Placebo,95,1.6,3.3,SD
+NCT03679598,0,Within-individual % Change in Plasma Desmosine/Isodesmosine,',% change,change,treatment,Alvelestat (MPH966),29,10.0619,27.8489,SD
+NCT01890746,1,Change From Baseline in the Left Ventricular Ejection Fraction (LVEF).,change from BL to worse post-BL case,LVEF percent,change,treatment,Eltrombopag (ELQ) QD,58,-4.1,8.61,SD
