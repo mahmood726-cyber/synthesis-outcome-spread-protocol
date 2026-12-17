@@ -1,0 +1,81 @@
+nct,outcome_index,outcome,row,unit,value_type,role,group,n,mean,sd,dispersion_as_posted
+NCT01617083,0,Children's Yale-Brown Obsessive Compulsive Scale (CY-BOCS),After 4 week randomization,units on a scale,final,placebo,Placebo,14,23.45,7.820063938357537,SE converted to SD
+NCT01382901,0,International Restless Legs Syndrome (IRLS) Total Score,',Scores on a scale,change,placebo,Placebo,19,-4.0,0.04,SD
+NCT01933919,0,Mean Change From Baseline in the Japanese Children's Yale-Brown Obsessive Compulsive Scale 10-item Total Score at the End of Treatment in the First Phase,',units on a scale,change,placebo,Placebo,18,-6.6,7.52,SD
+NCT00438464,18,Comparison of Biomarkers Between Treatment Arms: Percentage Change of Tumor Cells Exhibiting Detectable Staining Within Gleason Grade 3 (GG3) Biomarker Subgroups at Prostatectomy,"VEGF (N=37,55)",Percentage of tumor cell involvement,change,placebo,Placebo Arm Within GG3,68,63.7,38.0,SD
+NCT00223080,3,Changes in HIV-1 Viral Load in Volunteers Developing HIV Infection During the Trial for the MITT Population,First positive serology,log [HIV-1 viral load (unitless)],change,placebo,Placebo,73,4.187,0.8629443782770706,SE converted to SD
+NCT00638027,0,Difference in Ashworth Spasticity Scale Score Between Baseline and 12 Weeks,',units on a scale,final,placebo,Placebo,10,-1.0,2.67,SD
+NCT00663858,0,International Prostate Symptom Score (IPSS),',Units on a scale,final,treatment,Cetrorelix 78+78,207,-6.2,5.68,SD
+NCT01292447,0,Mean Pain Score During IUD Insertion,',score on a scale,final,treatment,Study Group,72,35.2,27.7,SD
+NCT00249288,3,Efficacy of Folate Supplementation for Reducing Negative Symptoms as Measured by the SANS Modified Total,',Units on a scale,change,treatment,Folate,14,-8.5,7.6,SD
+NCT01134731,0,"Mean Score of Beck Scale for Suicidal Ideation of Three Treatment Groups (Paliperidone, Lithium and Placebo) After 3 Months of Treatment",',units on a scale,final,treatment,Paliperidone,23,22.1,8.6,SD
+NCT02472847,0,BOLD Signal Measured by Functional Magnetic Resonance Imaging (fMRI),',parameter estimates (arbitrary units),final,placebo,Placebo,22,0.1631,0.16784,SD
+NCT04788511,0,Change in Kansas City Cardiomyopathy Questionnaire Clinical Summary Score (KCCQ-CSS),',Score on a scale,change,placebo,Placebo,237,10.3,17.3,SD
+NCT00129220,0,Change From Baseline to 3 Week Endpoint in Young Mania Rating Scale (YMRS) Total Score,',units on a scale,change,placebo,Placebo,97,-6.8,14.0,SD
+NCT04436497,0,Disease Progression as Assessed by the ALSFRS-R Total Score,',ALSFRS-R total score points per month,final,treatment,Zilucoplan,122,-1.11,0.083,SD
+NCT05583955,0,Change From Baseline to End of 6 Weeks in Total MLGSSS,',Score on a scale,change,treatment,Active,33,-7.0,13.32,SD
+NCT01766713,0,Change in Liver Fat as Measured by MRI-PDFF,week 24,percentage of total fat,change,treatment,Ezetimibe,23,11.6,6.9,SD
+NCT04074265,0,Opioid Consumption,',mEQ/kg,final,placebo,Normal Saline,17,1.87,2.05,SD
+NCT04600323,0,Change in Cognitive Function Composite Score at 12 Months,12 months,T-score,change,treatment,Sodium Bicarbonate,17,49.3,11.0,SD
+NCT00725075,0,Change From Baseline in Modified Scale for the Assessment of Negative Symptoms (SANS 1-22 Composite Score) at Week 12,',Score on a Scale,change,placebo,Placebo,62,-11.21,11.28,SD
+NCT04036110,0,Serum Vitamin C Level at Baseline,',ng/mL,final,treatment,Intervention 2 (1000 mg),10,16079.0,12564.0,SD
+NCT00618956,0,Change From Baseline in Mean Systolic Blood Pressure Following 12-hour Period Post-AM Dose at Visit 4,Change in SBP in Normotensive Patients,mm Hg,change,placebo,Placebo,89,-0.9,9.433981132056603,SE converted to SD
+NCT02218190,0,Recovery of Bowel Function,',Hours,final,treatment,Alvimopan,13,43.2,23.1,SD
+NCT01129102,0,"Patient Response to Treatment for Dysmenorrhea, as Evaluated by Difference of Total Dysmenorrhea Score (Baseline/Pretreatment-End of Treatment)",End of treatment,units on a scale,final,placebo,Placebo,54,2.9,1.55,SD
+NCT06120530,0,Pain Score at 4 Hours,',score on a scale,final,placebo,Placebo,47,3.77,2.52,SD
+NCT01635101,0,Total Rescue Opioid Consumption,',µg/kg,final,placebo,Placebo,69,180.2,184.7,SD
+NCT04801849,0,Relative Change in Alanine Aminotransferase (ALT) From Baseline to 24 Weeks,',% change,change,treatment,"Vitamin E, 400 IU",49,-36.3,31.1,SD
+NCT03689452,1,Change in Hair Caliber Using Trichoscopy,Week 24,mm,change,placebo,Placebo Group,14,-0.006,0.0063,SD
+NCT01420848,0,Students Stress Levels,',units on a scale,final,placebo,Placebo Group,22,72.45,25.65,SD
+NCT03054740,0,Pain Scale Using Visual Analog Scale,',score on a scale,final,placebo,Nature's Tears,15,1.6,1.639,SD
+NCT02690194,0,Pre-therapy/Pre-procedure Stress Level Measured by Blood Pressure,BP-Systolic,mmHg,final,placebo,Placebo Group,16,121.9,17.5,SD
+NCT01394718,0,Total Opiate Requirement,',mg/kg,final,treatment,Intravenous Acetaminophen,29,1.01,0.32,SD
+NCT03120351,0,Pain Disability Index Score (PDI) at Six Months Following Surgical Procedure,PDI on postoperative day 180,units on a scale,final,placebo,Placebo Patch,39,4.8,15.5,SD
+NCT01528787,0,Intraocular Pressure (IOP),"Day 2, 1600 hours",mmHg,final,placebo,AR-13324 Ophthalmic Solution Vehicle,23,21.41,3.11,SD
+NCT02092649,0,Change in Resting Metabolic Rate From Baseline,Baseline - Week 12,percent change,change,treatment,Omega-3 Complete,13,0.67,8.65,SD
+NCT01277341,0,Mean Change From Baseline (Pre-Dose) in Subject-rated Reflective TNSS,',score on a scale,change,placebo,Placebo,130,-0.99,1.69,SD
+NCT01116895,0,Percentage Change in Psoriasis Area and Severity Index (PASI),',percentage of change in PASI index score,change,treatment,LEO 22811 3.0 mg,18,-12.7,45.2,SD
+NCT03379662,0,Mean Change From Baseline to Study Endpoint in the Aberrant Behavior Checklist (ABC) Irritability & Agitation Subscale Score.,',score on a scale,change,placebo,Placebo Laser,19,0.37,1.38,SD
+NCT02021669,0,Beck Depression Inventory-II (BDI-II),Post Treatment (10 Weeks),score on a scale,change,treatment,Omega-3 Supplement,71,11.0,9.9,SD
+NCT02410902,0,Primary Outcome Measurements to Determine Efficacy of Treatment With CM-AT Versus Placebo for Changes in the Aberrant Behavior Checklist Subscale for Irritability / Agitation (ABC-I) Between Baseline and Week 12/Termination Visit,',units on a scale,change,placebo,Placebo,98,-5.5,9.19,SD
+NCT03027557,0,Change in Lumbar Spine Bone Mineral Density,',g/cm^2,change,treatment,Combined Treatment.,14,0.03,0.03367491648096547,SE converted to SD
+NCT01469065,0,Change From Baseline (Day -1) in Mean Daily Glucose at Day 14,Baseline (Day -1),milligram/deciliter (mg/dL),change,placebo,Placebo,16,228.67,36.26,SD
+NCT00492531,3,Change in Exercise Capacity as Assessed by 6 Minute Walk.,',meters,change,treatment,Sildenafil,37,-16.0,20.0,SD
+NCT03133793,0,Change in Health Status of Patients With HFpEF,',Scores on a scale,change,placebo,Placebo Only,37,4.15,24.04,SD
+NCT00552760,0,Pittsburgh Sleep Quality Index (PSQI) Global Score,Month 6,units on scale,final,placebo,Placebo,41,8.76,6.275061752684191,SE converted to SD
+NCT00594022,0,Latency to Persistent Sleep (LPS),',minutes,final,treatment,"Group 1- ""VirtuSom"" - Stim",132,48.14,70.41,SD
+NCT05126563,0,Changes From Baseline in Visual Analog Scale of Neurological Symptoms. - Extreme Fatigue (ANCOVA Model),',score on a scale (10 points total),change,placebo,Placebo,40,-2.43,3.345689764458146,SE converted to SD
+NCT03074409,0,Heartbeat Detection (Interoception) Accuracy,',ratio of correct heartbeat counting,final,treatment,Oxytocin,37,0.637,0.2128966885604377,SE converted to SD
+NCT02343276,0,Pain Assessment Using Visual Analogue Scale,',score on a scale,final,placebo,Placebo,164,24.75,23.1,SD
+NCT02560389,0,Galvanic Skin Response,',Unitless,final,treatment,200mg L-DOPA,27,0.36,0.05,SD
+NCT00353704,0,Mean VAS Pain (Visual Analogue Scale)at Rest (0-100 mm),',Units on a scale,final,placebo,Placebo,24,22.5,14.4,SD
+NCT01117948,0,Cognitive Performance - ADAS-cog+,',units on a scale,change,treatment,Lornoxicam,93,-0.05,6.75,SD
+NCT01535014,1,Average Body Weight Change After 24 Weeks of Treatment,',kilogram,change,treatment,Dietressa 1,208,-4.4,4.2,SD
+NCT00432991,1,"Subject's Self-rated Intra-operative Nausea Level on a Scale of 0-3, Where 0=no Nausea, 1=Mild Nausea, 2=Moderate Nausea, and 3=Severe Nausea.",',units on a scale,final,placebo,Saline Placebo,15,0.16,0.32,SD
+NCT02083107,0,Intraoperative Blood Loss,',millilitres,final,placebo,Rectal & Sublingual Placebo,212,641.7,135.7,SD
+NCT02424630,0,Visual Analog Scale (VAS) Pain Score,1h,units on a scale,final,treatment,ISB With SSNB,24,2.0,1.2,SD
+NCT01927055,0,Change in Dizziness/ Lightheadedness/ Feeling Faint/ or Feeling Like You Might Blackout (OHSA Item 1),',units on a scale,change,placebo,Placebo,20,-0.5,1.8,SD
+NCT00674466,0,Reduction of HbA1c From Baseline,',Percent (%),change,treatment,1.5 mg or 2.0 mg CJC-1134-PC,27,-0.55,0.672,SD
+NCT03106740,0,Changes in Thalamic Standardized Uptake Value Ratio (SUVR),- Post-treatment Thalamic SUVR,Standardized uptake value ratio,change,treatment,Minocycline Arm,25,1.189,0.045,SD
+NCT01606202,0,Change From Baseline in Mean Central Neuropathic Pain 11-Point Numerical Rating Scale Scores at the End of Treatment (up to 51 Days).,',units on a scale,change,placebo,Placebo,59,-0.69,1.39,SD
+NCT01920594,0,Change From Baseline to Peak in Cerebrospinal Fluid (CSF) S100 Beta Within 48 Hours Following Descending Thoracic Aorta/Thoracoabdominal Aortic Aneurysm (DTA/TAAA) Repair,',Nanograms per liter (ng/L),change,placebo,Placebo,27,566.78,1897.172,SD
+NCT03300570,0,"Pharmacological Effect on Cyclic Guanosine Monophosphate (cGMP) Levels for Dolcanatide Arm Versus (vs.) Placebo, as Measured by the Differences in Mean cGMP Levels After 7 Days of Intervention",',pmol/mg,final,treatment,Arm B (Dolcanatide),13,-0.42,0.43,SD
+NCT02727699,0,ADAS-Cog v14,',units on a scale,final,treatment,Xanamem™,86,-1.5,6.47,SD
+NCT01553318,0,Change From Baseline in Weekly Average Pain Score on the Visual Analog Scale at Week 10,',units on a scale,change,treatment,Ketotifen,24,-1.33,1.92,SD
+NCT01752712,0,Birchwood Social Function Scale (BSFS) Total Score,Follow-Up Week 36,units on a scale,final,placebo,CBSST + Placebo,20,125.8,21.4,SD
+NCT01040858,0,Multiple Sclerosis Neuropsychological Screening Questionnaire-Patient Version,',units on a scale,final,placebo,Placebo Comparison Group,51,36.35,10.23,SD
+NCT04888169,0,Change in PTSD Checklist-5 (PCL) Score (Before/After Training),',Scores on a scale,change,treatment,Attention Control Training - Word Stimuli,72,-4.65,15.1,SD
+NCT03738475,0,Change From Baseline in Interferon-Gamma Spot Forming Units (IFN-gamma SFUs) in a Gliadin-specific Enzyme-linked Immunospot (ELISpot) at Day 20,Change at Day 20,SFUs/10^6 cells PBMC,change,treatment,TIMP-GLIA 8 mg/kg,13,2.01,6.958,SD
+NCT00816023,0,Cumulative Volume of Packed Red Blood Cells Transfused at 12 Hours Post Surgery,',mL,final,treatment,Ecallantide Low Dose,65,401.9,624.87,SD
+NCT01210079,0,Change in Pain Threshold Time From Baseline to Week 5,',seconds,change,treatment,Gabapentin,10,2.95,7.621089161005795,SE converted to SD
+NCT01116895,0,Percentage Change in Psoriasis Area and Severity Index (PASI),',percentage of change in PASI index score,change,placebo,Placebo,14,-5.6,44.9,SD
+NCT03112681,0,Effect of a 16-week Treatment Regimen of Saroglitazar Magnesium 2 mg and 4 mg on Alkaline Phosphatase (ALP) Levels in Patients With Primary Biliary Cholangitis.,',U/L,final,placebo,Placebo,10,-11.15,27.36,SD
+NCT01617083,0,Children's Yale-Brown Obsessive Compulsive Scale (CY-BOCS),After 4 week randomization,units on a scale,final,treatment,Azithromycin,18,20.53,7.848885271170677,SE converted to SD
+NCT00161473,0,Mean Clinical Global Impression of Change (CGIC) at Last Observation,',units on a scale,change,placebo,Placebo,11,4.5,1.6,SD
+NCT05376176,0,Change From Baseline in Best Corrected Visual Acuity (BCVA) With Contrast Level of 100% at Month 18,',LogMAR,change,placebo,Placebo Vehicle BID,22,0.026,0.09521543992441561,SE converted to SD
+NCT04092907,0,Inferior Corneal Staining (ICS) Score,',units on a scale,change,treatment,HBM9036 0.25% Ophthalmic Solution,47,1.8,0.44,SD
+NCT03078907,0,Change From Baseline to Week 24 in Actigraphy Assessed Daily Life Physical Activity (DLPA) for Variables Expressed in Minutes,Daily time spent in NSA (Freedson '98),minutes,change,treatment,Selexipag,53,-15.2,79.78,SD
+NCT05836025,0,Measure of Ovarian Reserve,12 months,ng/mL,final,placebo,Placebo,25,0.97,0.89,SD
+NCT03948646,1,Observed Change in Participant (Vehicle Arm vs SB Gel 15% Arm) Ranked Gravimetric Sweat Production From Baseline to End of Treatment,',milligrams,change,placebo,Vehicle,157,-7.22,93.255,SD
+NCT02988882,0,Ocular Itching Post-CAC (Conjunctival Allergen Challenge) at Visit 6,',units on a scale,final,placebo,Placebo Vehicle,42,2.31,1.115,SD
+NCT01619839,0,The Mean Change From Baseline Pain Score to Pain Score at the End of the Double-blind Randomized Treatment Period.,',Change in Pain Score,change,treatment,NKTR-181,106,-0.06,1.6678920828398942,SE converted to SD
