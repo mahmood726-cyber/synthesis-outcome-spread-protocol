@@ -9,7 +9,7 @@
 
 **Methods.** We used randomised, parallel-group, placebo-controlled trials with results posted on ClinicalTrials.gov, taking one primary continuous outcome per trial. The protocol, code and data manifest were frozen and publicly deposited before any treatment-placebo comparison was computed. For final values we pooled the ratio of coefficients of variation (treatment/placebo); for changes from baseline, the ratio of standard deviations. Multilevel random-effects models had cluster-robust errors by sponsor. A 95% interval within 0.90 to 1.10 meant no material change in average spread.
 
-**Results.** Of 17,944 downloaded trials, 3,328 were eligible. The coefficient-of-variation ratio was 1.012 (0.989 to 1.037) in 1,291 trials, and the standard deviation ratio for changes from baseline was 1.051 (1.020 to 1.082) in 1,883 trials. Both met the rule for no material change. Trial-level 95% prediction intervals were wide (0.61 to 1.69 and 0.42 to 2.61). When bounded scales were excluded, the change-from-baseline ratio was 1.128 (1.074 to 1.185), which is inconclusive under the same rule. A placebo-versus-placebo negative control was too imprecise to be informative (1.087 (0.777 to 1.522); 62 pairs).
+**Results.** Of 17,944 downloaded trials, 3,328 were eligible. The coefficient-of-variation ratio was 1.012 (0.989 to 1.037) in 1,291 trials, and the standard deviation ratio for changes from baseline was 1.051 (1.020 to 1.082) in 1,883 trials. Both met the rule for no material change. Trial-level 95% prediction intervals were wide (0.61 to 1.69 and 0.42 to 2.61). When bounded scales were excluded, the change-from-baseline ratio was 1.128 (1.074 to 1.185), which is inconclusive under the same rule. A placebo-versus-placebo negative control was too imprecise to be informative (1.087 (0.777 to 1.522); 62 pairs). A check of sampled rows found more extraction errors than planned for, so the rules were revised after results; the revised ratios were 1.018 (0.994 to 1.044) and 1.052 (1.022 to 1.083).
 
 **Conclusions.** Averaged over these trials, active treatment did not materially change the spread of the primary outcome compared with placebo, although change-from-baseline outcomes without bounded scales leave this less certain. This does not show that treatments affect patients equally, and individual trials varied widely.
 
@@ -33,7 +33,9 @@ We asked a narrower question at larger scale: in placebo-controlled trials regis
 
 **Model and decision rule.** Sponsor and trial random effects, fitted by restricted maximum likelihood, with cluster-robust (CR2) standard errors by sponsor and Satterthwaite degrees of freedom [9,10]. Ratios of 0.90 to 1.10 were set in advance as no material change: an interval wholly inside met that rule, wholly outside was material, and otherwise the result was inconclusive. No adjustment was made for having two primary ratios.
 
-**Checks.** A second implementation in R, using metafor [11], re-derived both primary ratios and agreed within the planned tolerance of 0.001. It was written by the same AI system and used the same extracted data, so it checks the model and not the extraction. A human check of 80 randomly drawn group rows against the registry is planned: [HUMAN CHECK NOT YET DONE].
+**Checks.** A second implementation in R, using metafor [11], re-derived both primary ratios and agreed within the planned tolerance of 0.001. It was written by the same AI system and used the same extracted data, so it checks the model and not the extraction. The protocol set a limit of 4 wrong rows in 80 randomly drawn group rows, above which the extraction rules would be revised. A human check is planned: [HUMAN CHECK NOT YET DONE].
+
+**Deviation from the protocol.** Before any human check, an AI system checked 80 sampled rows. All numbers matched the registry, but at least 10 trials were wrong in kind, mainly pre-treatment measurements taken as outcomes and change scores classed as final values. We therefore revised the rules after the planned analysis had been seen, committed the revision, and reran the analysis. A fresh sample of 80 rows again matched on all numbers, with 3 clear errors and 3 doubtful rows. The planned results remain primary; the revised ones are shown beside them.
 
 Reporting follows guidance for meta-epidemiological research [12].
 
@@ -62,6 +64,8 @@ Reporting follows guidance for meta-epidemiological research [12].
 |---|---|---|---|---|---|---|
 | Coefficient-of-variation ratio, final values | 1,291 | 571 | 1.012 (0.989 to 1.037) | 0.61 to 1.69 | 0.020 | 0.048 |
 | Standard deviation ratio, changes | 1,883 | 728 | 1.051 (1.020 to 1.082) | 0.42 to 2.61 | 0.054 | 0.160 |
+
+**Revised extraction (deviation).** The revised rules gave 3,304 eligible trials. The coefficient-of-variation ratio was 1.018 (0.994 to 1.044) in 1,257 trials and the change-from-baseline ratio 1.052 (1.022 to 1.083) in 1,978; without bounded scales the latter was 1.127 (1.075 to 1.182). All three verdicts were unchanged.
 
 **Secondary results.** The unscaled standard deviation ratio for final values was 0.989 (0.966 to 1.012) in 1,445 trials. The log standard deviation ratio rose with the log ratio of means: slope 0.35 (95% CI 0.20 to 0.49) for final values and 0.13 (0.08 to 0.18) for changes, which supports scaling by the mean where that is possible. Results by therapy area are in Table 3; by outcome type and drug in the supplement. These are many comparisons without adjustment and should be read as descriptive.
 
@@ -109,7 +113,7 @@ Across 3,328 placebo-controlled trials, the average spread of the primary outcom
 
 **Limitations.**
 
-- Extraction was automated and no person has yet checked it.
+- Extraction was automated, its first version failed the planned error limit, the revision was made after results were seen, and no person has yet checked either version.
 - About 8 in 10 downloaded trials contributed nothing, mostly because no primary outcome was posted as a mean with a standard deviation or error. The results do not describe all placebo-controlled trials, and unregistered trials and trials without posted results are absent.
 - The registry does not link results groups to protocol arms; some links rest on titles.
 - Change and final values were told apart from free text. Mislabelled standard errors and standard deviations, and count outcomes missed by the text rules, may remain.

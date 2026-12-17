@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 R = json.loads((ROOT / "results/results.json").read_text(encoding="utf-8"))
 C = json.loads((ROOT / "results/counts.json").read_text(encoding="utf-8"))
 F = C["flow"]
+V2 = json.loads((ROOT / "results/results_v2.json").read_text(encoding="utf-8"))
+C2 = json.loads((ROOT / "results/counts_v2.json").read_text(encoding="utf-8"))
 CV = "CV ratio, final values"
 VR = "variability ratio, change from baseline"
 P, S, Q, N = R["primary"], R["sensitivity"], R["secondary"], R["negative_control"]
@@ -36,11 +38,15 @@ rc = Q["variability ratio on mean ratio, change"]["slope_on_ln_mean_ratio"]
 others = [v for k, block in S.items() for name, v in block.items() if not (k == VR and name == "bounded scales excluded")]
 assert all(v["verdict"] == "no material change" for v in others), "a sensitivity verdict differs; rewrite the text"
 
+a2, b2 = V2["primary"][CV], V2["primary"][VR]
+bnd2 = V2["sensitivity"][VR]["bounded scales excluded"]
+assert a2["verdict"] == a["verdict"] and b2["verdict"] == b["verdict"] and bnd2["verdict"] == bnd["verdict"]
+
 abstract = f"""**Background.** If a treatment helps some patients much more than others, outcomes may spread out more in the treated group than in the placebo group. We compared that spread across placebo-controlled trials in many fields.
 
 **Methods.** We used randomised, parallel-group, placebo-controlled trials with results posted on ClinicalTrials.gov, taking one primary continuous outcome per trial. The protocol, code and data manifest were frozen and publicly deposited before any treatment-placebo comparison was computed. For final values we pooled the ratio of coefficients of variation (treatment/placebo); for changes from baseline, the ratio of standard deviations. Multilevel random-effects models had cluster-robust errors by sponsor. A 95% interval within 0.90 to 1.10 meant no material change in average spread.
 
-**Results.** Of {n(F['trials downloaded'])} downloaded trials, {n(C['eligible trials'])} were eligible. The coefficient-of-variation ratio was {est(a)} in {n(a['trials'])} trials, and the standard deviation ratio for changes from baseline was {est(b)} in {n(b['trials'])} trials. Both met the rule for no material change. Trial-level 95% prediction intervals were wide ({pi(a)} and {pi(b)}). When bounded scales were excluded, the change-from-baseline ratio was {est(bnd)}, which is inconclusive under the same rule. A placebo-versus-placebo negative control was too imprecise to be informative ({est(pp)}; {pp['trials']} pairs).
+**Results.** Of {n(F['trials downloaded'])} downloaded trials, {n(C['eligible trials'])} were eligible. The coefficient-of-variation ratio was {est(a)} in {n(a['trials'])} trials, and the standard deviation ratio for changes from baseline was {est(b)} in {n(b['trials'])} trials. Both met the rule for no material change. Trial-level 95% prediction intervals were wide ({pi(a)} and {pi(b)}). When bounded scales were excluded, the change-from-baseline ratio was {est(bnd)}, which is inconclusive under the same rule. A placebo-versus-placebo negative control was too imprecise to be informative ({est(pp)}; {pp['trials']} pairs). A check of sampled rows found more extraction errors than planned for, so the rules were revised after results; the revised ratios were {est(a2)} and {est(b2)}.
 
 **Conclusions.** Averaged over these trials, active treatment did not materially change the spread of the primary outcome compared with placebo, although change-from-baseline outcomes without bounded scales leave this less certain. This does not show that treatments affect patients equally, and individual trials varied widely."""
 
@@ -102,7 +108,9 @@ We asked a narrower question at larger scale: in placebo-controlled trials regis
 
 **Model and decision rule.** Sponsor and trial random effects, fitted by restricted maximum likelihood, with cluster-robust (CR2) standard errors by sponsor and Satterthwaite degrees of freedom [10,11]. Ratios of 0.90 to 1.10 were set in advance as no material change: an interval wholly inside met that rule, wholly outside was material, and otherwise the result was inconclusive. No adjustment was made for having two primary ratios.
 
-**Checks.** A second implementation in R, using metafor [12], re-derived both primary ratios and agreed within the planned tolerance of 0.001. It was written by the same AI system and used the same extracted data, so it checks the model and not the extraction. A human check of 80 randomly drawn group rows against the registry is planned: [HUMAN CHECK NOT YET DONE].
+**Checks.** A second implementation in R, using metafor [12], re-derived both primary ratios and agreed within the planned tolerance of 0.001. It was written by the same AI system and used the same extracted data, so it checks the model and not the extraction. The protocol set a limit of 4 wrong rows in 80 randomly drawn group rows, above which the extraction rules would be revised. A human check is planned: [HUMAN CHECK NOT YET DONE].
+
+**Deviation from the protocol.** Before any human check, an AI system checked 80 sampled rows. All numbers matched the registry, but at least 10 trials were wrong in kind, mainly pre-treatment measurements taken as outcomes and change scores classed as final values. We therefore revised the rules after the planned analysis had been seen, committed the revision, and reran the analysis. A fresh sample of 80 rows again matched on all numbers, with 3 clear errors and 3 doubtful rows. The planned results remain primary; the revised ones are shown beside them.
 
 Reporting follows guidance for meta-epidemiological research [13].
 
@@ -123,6 +131,8 @@ Reporting follows guidance for meta-epidemiological research [13].
 | Ratio | Trials | Sponsors | Estimate (95% CI) | 95% prediction interval | Variance between sponsors | Variance between trials |
 |---|---|---|---|---|---|---|
 {t1}
+
+**Revised extraction (deviation).** The revised rules gave {n(C2['eligible trials'])} eligible trials. The coefficient-of-variation ratio was {est(a2)} in {n(a2['trials'])} trials and the change-from-baseline ratio {est(b2)} in {n(b2['trials'])}; without bounded scales the latter was {est(bnd2)}. All three verdicts were unchanged.
 
 **Secondary results.** The unscaled standard deviation ratio for final values was {est(fv)} in {n(fv['trials'])} trials. The log standard deviation ratio rose with the log ratio of means: slope {rf['estimate']:.2f} (95% CI {rf['low']:.2f} to {rf['high']:.2f}) for final values and {rc['estimate']:.2f} ({rc['low']:.2f} to {rc['high']:.2f}) for changes, which supports scaling by the mean where that is possible. Results by therapy area are in Table 3; by outcome type and drug in the supplement. These are many comparisons without adjustment and should be read as descriptive.
 
@@ -152,7 +162,7 @@ Across {n(C['eligible trials'])} placebo-controlled trials, the average spread o
 
 **Limitations.**
 
-- Extraction was automated and no person has yet checked it.
+- Extraction was automated, its first version failed the planned error limit, the revision was made after results were seen, and no person has yet checked either version.
 - About 8 in 10 downloaded trials contributed nothing, mostly because no primary outcome was posted as a mean with a standard deviation or error. The results do not describe all placebo-controlled trials, and unregistered trials and trials without posted results are absent.
 - The registry does not link results groups to protocol arms; some links rest on titles.
 - Change and final values were told apart from free text. Mislabelled standard errors and standard deviations, and count outcomes missed by the text rules, may remain.

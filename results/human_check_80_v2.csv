@@ -1,0 +1,81 @@
+nct,outcome_index,outcome,row,unit,value_type,role,group,n,mean,sd,dispersion_as_posted
+NCT01391507,0,Change From Baseline in Left Ventricular Ejection Fraction (LVEF) at Month 6,Change at Month 6,Percentage of blood pumped out,change,treatment,COR-1 160 mg,12,-0.9,3.09,SD
+NCT00441363,0,Change in Baseline to End of Study in HbA1c,',% HbA1c,change,placebo,Placebo,34,-0.5,0.87,SD
+NCT01082588,0,Change in LDL-cholesterol Between Baseline and Week 12,',mg/dl,change,placebo,Placebo,23,-2.913,16.434,SD
+NCT02427464,0,Change in the Average 24 Hour Pain Score From Baseline to Day 90,',units on a scale,change,placebo,Placebo,154,-1.57,2.07,SD
+NCT01520363,0,"Change in Mullen; Visual Reception Sub-scale Scores, Pre- and Post-Intervention",',score on a scale,change,treatment,Study Drug-dextromethorphan (DM),24,5.45,3.419,SD
+NCT03613740,0,Waist Circumference (WC),',cm,final,treatment,Fucoxanthin,13,98.9,9.3,SD
+NCT02700529,0,"Change in Skin Thickness of the Calf of the Most Affected Leg, Measured by Skinfold Calipers",',mm,change,treatment,Ubenimex,16,-6.83,7.652,SE converted to SD
+NCT00375934,0,Average Numeric Pain Rating Score (NPRS) Over 48 Hours After Bunionectomy,',units on a scale,final,treatment,Zipsor (Diclofenac Potassium) Liquid Filled Capsule,99,3.3,2.2,SD
+NCT03463031,0,Change From Baseline in Average AM and PM Subject-reported 12-hour Reflective Total Nasal Symptom Score ( rTNSS) Over the 14-day Treatment Period,Mean Change from baseline to end of treatment,units on a scale,change,treatment,GSP 301 NS,222,-2.2,0.17,SD
+NCT01087931,0,"Pain, Cumulative Visual Analog Score, 1st Follow Up",',units on a scale,final,placebo,Saline,19,21.7,17.0,SD
+NCT01377623,0,Quality of Recovery Score (QoR-40),',units on a scale,final,treatment,Dexmedetomidine Group (PFD),26,183.04,2.76,SD
+NCT03039192,0,Change From Baseline in Montgomery Asberg Depression Rating Scale (MADRS) Total Score at 24 Hours After the First Dose (Day 2) (Last Observation Carried Forward [LOCF] Data) During Double-blind Phase,',units on a scale,change,placebo,Placebo Plus SOC Antidepressant Treatment,112,-12.8,10.73,SD
+NCT02028221,0,Change in Breast Density at 6 Months,',cm^3,change,placebo,Placebo,41,-5.45,48.91,SD
+NCT00946309,0,Gene Expression of Phase II Enzymes,Glutathione peroxidase 4 (GPX4) expression,-fold change in expression,change,placebo,Placebo,10,0.26,1.1,SD
+NCT04574999,0,Change From Baseline to Week 12 in Maturation Value (MV) After 12 Weeks of Treatment,',vaginal health index,change,treatment,0.005% Estriol Group,114,26.9,23.33,SD
+NCT05356013,0,Change in Zanarini Rating Scale for Borderline Personality Disorder (ZAN-BPD) Total Score,',Score on a scale,change,placebo,Placebo,23,-6.87,6.8,SD
+NCT00449696,5,Change From Baseline in Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) Visual Analog Scale (VAS) Pain Subscore,',scores on a scale,change,treatment,Gel-200,247,27.8,29.26,SD
+NCT00755183,0,Meibomian Gland Secretion Appearance at Visit 4 (Day 168),',units on a scale,final,treatment,Testosterone Ophthalmic Solution,18,0.8,0.5,SD
+NCT02425826,0,Mean Percentage Change From Baseline in the Product of BSA (%) and the sPGA Which is Considered as the Total Psoriasis Severity Index at Week 16,',percentage change,change,treatment,Apremilast,147,-48.07,43.699,SD
+NCT02307279,0,Co-Primary Outcome: Percent Change in Body Weight,',percentage change in body weight,change,treatment,Gelesis100,223,-6.41,5.79,SD
+NCT00845507,0,Change in Weight From Baseline to Endpoint.,',Pounds,change,placebo,Placebo Group,29,5.9,10.3,SD
+NCT02022670,0,Baseline and Week 10 Flow-Mediated Dilation,Week 10,%Change,change,placebo,Placebo,10,3.74,1.6095993290257051,SE converted to SD
+NCT02792257,0,Symptoms of Agitation as Measured by the Pittsburgh Agitation Scale,Week 3,score on a scale,final,treatment,Dronabinol,37,4.0,3.52,SD
+NCT04964557,5,Vital Signs - Temperature,Day 281,Celsius,final,placebo,Placebo,188,36.391,0.363,SD
+NCT01842633,0,Sum of Pain Intensity Difference (SPID) of Treatment and Placebo at 4 Hours,',score on a scale,change,treatment,Paracetamol/ Caffeine Caplets,62,-6.13,2.164,SD
+NCT01694667,0,Change in Aberrant Behavior Checklist - Hyperactivity Subscale (ABC-H) Score,',units on a scale,change,placebo,Placebo,28,-3.4,7.5,SD
+NCT01490073,0,"Patient-reported Pain at Passage of Insertion Device Through Cervix, as Measured on a 100 mm VAS",',mm,final,placebo,Placebo Ointment,12,53.9,28.1,SD
+NCT01735630,0,Change From Baseline in NPI-C Combined Agitation and Aggression Subscores (NPI-C A+A).,',units on a scale,change,treatment,ELND005,157,-4.3,8.770974860299166,SE converted to SD
+NCT01440881,0,Measure Neutrophils to Measure Kidney Injury,Gene: TUFT1,log2 expression,final,placebo,Placebo,15,5.63,0.195,SD
+NCT02914509,0,Mean IOP,8AM,mmHg,final,treatment,OTX-TP (Sustained Release Travoprost) Intracanalicular Depot,343,21.0,3.7040518354904273,SE converted to SD
+NCT02960204,0,Mean Change in Hepatic Venous Pressure Gradient (HVPG),',mmHg,change,placebo,Matching Placebo,64,-0.18,3.028,SD
+NCT03137121,0,Mean Nausea Scores,',units on a scale,final,placebo,Placebo,14,9.0,2.0,SD
+NCT02331680,0,Change From Baseline in Daily Urine Volume,',mL,change,treatment,OPC-41061 30mg/Day,38,111.8,557.7,SD
+NCT01449955,0,Clinician Administered Posttraumatic Stress Disorder Scale (CAPS),1 month posttreatment,scores on a scale,final,placebo,Placebo,24,64.54,17.88,SD
+NCT01125436,0,Peak VO2,',ml/kg/min,change,treatment,Cholecalciferol + Calcium,24,-0.17,2.07,SD
+NCT02464176,0,Duration of Sensory Blockade,',hours,final,treatment,8 mg Dexamethasone Group,50,18.1,7.1,SD
+NCT00607789,0,Binge Eating Days,',Mean Number of days,final,placebo,Placebo Group,20,3.8,1.7,SD
+NCT02324972,0,Change From Baseline in Total Lesion Symptom Score (TLSS),Week 12 (Change from baseline),units on a scale,change,treatment,AQX-1125,20,-1.9,2.19,SD
+NCT00540124,0,Change From Baseline to 12 Week Endpoint in International Prostate Symptom Score (IPSS) Total Score,12 Week Change,units on a scale,change,treatment,Tadalafil,50,-5.8,4.6,SD
+NCT01606124,0,"Percent Change in Rectal ACF, Pre- and Post Intervention at 6 Months",',percentage change,change,placebo,Arm II (Placebo),17,0.0,62.7,SD
+NCT00421304,0,Respiratory Syncytial Virus (RSV) Load in the Upper Respiratory Tract as Measured by Quantitative Real Time Reverse Transcriptase Polymerase Chain Reaction (RT-PCR) at Day 0,',log10 copies/mL,final,placebo,Placebo,37,8.13,0.73,SD
+NCT02569437,0,Sino-nasal Outcome Test (SNOT 22),12 weeks,units on a scale,final,placebo,Sugar Pill,21,49.8,5.8,SD
+NCT00467584,0,Modified Fatigue Impact Scale Score,MFIS Total Score at 8 Weeks,units on a scale,final,placebo,Placebo,20,44.0,13.0,SD
+NCT05376176,0,Change From Baseline in Best Corrected Visual Acuity (BCVA) With Contrast Level of 100% at Month 18,',LogMAR,change,treatment,STN1010904 Ophthalmic Suspension 0.03% BID,31,0.039,0.09799265278580839,SE converted to SD
+NCT02490371,0,Change of Cortical Excitability From Baseline to at 4th Weeksand 12th Weeks Training in Motor Evoked Potential at 120% Resting MotorThreshold at Affected Hand,At 4th week,millivolt,change,placebo,Placebo+ Exercise,12,565.0,371.7,SD
+NCT01883427,0,Respiratory Infectious Symptoms,Days with URTI,days,final,treatment,Nasal Spray With Glucose Oxidase+Glucose,20,13.0,10.0,SD
+NCT01883505,0,Maximum Dermal Rating Score: Draize Score,',score,final,treatment,Period 1. ND0612,19,1.6,1.38,SD
+NCT02154763,0,0-1 h Postoperative Pain Level,',units on a scale,final,treatment,Intraperitoneal Ropivacaine,45,4.3149,2.1074,SD
+NCT02000973,0,Propofol Effect-site Concentration,',ug/ml,final,treatment,Lidocaine,20,1.14,0.35,SD
+NCT02906930,0,Change in HbA1c,In-trial,Percentage of HbA1c,change,placebo,Placebo,168,-0.3,1.2,SD
+NCT02079909,0,ADAS-cog Change From Baseline to Week 52,',units on a scale,change,treatment,T-817MA-H,117,7.08,8.177390292752328,SE converted to SD
+NCT01154166,0,"Mean Change From Baseline in Total Awake Time Spent ""Off"" at Week 24 Using Last Observation Carried Forward (LOCF)",',hours,change,treatment,Ropinirole PR,175,-2.1,2.58,SD
+NCT00595946,0,Mean Weekly Spontaneous Bowel Movements at Week 8,',SBMs/Week,final,placebo,Placebo,169,2.4,3.25,SD
+NCT00313313,0,Change From Baseline in Hemoglobin A1c (A1C) at Week 24,Week 24 Mean,percent,change,treatment,Saxagliptin 5 mg + Glyburide 7.5 mg,250,7.83,1.1700427342623003,SE converted to SD
+NCT02128113,0,Change From Baseline in Central Corneal Endothelial Cell Counts,',cells/mm^2,change,treatment,Omaveloxolone Opthalmic Suspension 1%,101,-260.3,304.58,SD
+NCT01460654,0,Percent Change in Spine Bone Density From Baseline to 12 Months,',percent change of bone mineral density,change,placebo,Testosterone and Placebo Alendronate,14,2.52,0.02,SD
+NCT00793910,0,Level of Pain,',units on a scale,final,treatment,Gabapentin,41,3.85,2.05,SD
+NCT00245583,0,Obsession Component of the Yale-Brown Obsessive-Compulsive Scale for Pathological Gambling (PG-YBOCS),Obsessions,score on a scale,final,treatment,Topiramate,20,12.65,2.08,SD
+NCT00688376,0,"Change From Baseline in the Test of Variables in Attention-Continuous Performance Test (TOVA-CPT) ""D-prime"" Standard Score (SS) at Week 12",',d-prime,change,treatment,Donepezil,39,5.2,8.77,SD
+NCT01869764,0,PUFA Levels in Normal and Metastatic Breast Tissue,Normal breast tissue 18:2 n-6,ug/ml,final,treatment,Arm I (Omega-3 Fatty Acid),22,60.986,40.392,SD
+NCT03937882,0,Change From Baseline in Inferior Corneal Staining Change From Pre-CAE®(Controlled Adverse Environment) to Post-CAE® at Day 15 (Visit 4) Using the Ora Calibra® Scale,',Score on a scale,change,treatment,Experimental: RGN-259,351,-0.41,0.841,SD
+NCT05735587,0,Change in Engagement in Physical Activity,',steps per day,change,placebo,Placebo Powder,10,346.0,624.0,SD
+NCT02539823,0,"Changes in Cue-Induced In-Clinic Craving (From Baseline to Post-cue (30 Minutes), and From Test Day 1 Through Test Day 4 (1 Week)) - Via the Visual Analog Scale for Craving (VASC)",First Post Cue Session 1,units on a scale,change,treatment,CBD 400mg,14,2.21,7.217657099086933,SE converted to SD
+NCT01200394,0,Change From Baseline in Urinary Albumin Creatinine Ratio (UACR) at Week 12,Change at Week 12,mg/mmol,change,placebo,Placebo,60,9.072,176.436,SD
+NCT00944658,0,"Changes of Apremilast in Patients With AS, Changes in BASDAI Score From Baseline",',units on a scale,change,placebo,Placebo,19,-0.77,1.47,SD
+NCT01887184,0,Consumption of Rescue Patient Controlled Propofol,',mg,final,placebo,Normal Saline,25,42.4,23.5,SD
+NCT02546609,0,Change in Hepatic Fat,',percentage,change,placebo,Placebo,22,-10.046,17.5335,SD
+NCT02188160,0,Bulbar Conjunctival Hyperemia,',score on a scale,final,placebo,Vehicle,77,1.36,0.626,SD
+NCT00218465,0,Time to Relapse to Smoking in the 5-week Relapse Prevention Phase.,',days,final,placebo,Placebo,48,12.4,12.5,SD
+NCT00332605,0,Penn Craving Scale,',units on a scale,final,placebo,Placebo,17,21.1,6.9,SD
+NCT00808470,0,Average Threshold Shift at 4 kHz in Both Ears,1 week after exposure,decibels,final,placebo,Placebo for Nutrients,35,0.11,2.25,SD
+NCT04679389,0,Efficacy of Acetazolamide on Ataxia Measured Via Miniature International Cooperative Ataxia Rating Scale (Mini-ICARS),',score on a scale,change,treatment,Acetazolamide,11,1.64,3.2,SD
+NCT02974907,0,Change in Ocular Discomfort,',Score on a scale,change,treatment,Experimental: RGN-259,299,0.07,1.035,SD
+NCT02584686,0,Cavernosal Artery Mean PSV Before Treatment,',cm/s,final,treatment,(BTX) A,12,24.5,4.8,SD
+NCT01490697,0,Physiological Posttraumatic Stress Disorder (PTSD) Probability as Determined From Psychophysiologic Responses to Traumatic Recollection,',percent probability,final,placebo,Placebo Plus Placebo,15,44.0,24.0,SD
+NCT00573144,0,Change in Left Ventricular End-Systolic Volume Index,',mL of blood/meter^2 body surface area,change,placebo,Placebo,28,-2.1,58.0,SD
+NCT00641537,1,"Safety Population: Mean Change From Baseline in Absolute Lymphocyte Count, Platelet, Neutrophils and Leukocytes at Week 120",Lymphocyte Count,10^9 cells per liter,change,placebo,Cladribine Low/Placebo (LLPP),73,0.3,0.4,SD
+NCT05314088,0,Experience Sampling Method (ESM) Resilience Resources-Hardiness,1 month,Units on a scale,final,treatment,RISE+ Resilience Intervention,25,2.53,0.65,SE converted to SD
+NCT03954041,0,Change From Baseline in Mean Total Contusion Volume (Hematoma Plus Perihematomal Edema) at 96 Hours as Measured by Brain Imaging,Change From Baseline at 96 Hours,mL,change,placebo,Placebo,34,18.91,23.804,SD
+NCT02369211,0,Post Anesthesia Care Unit Length of Stay,',minutes,final,treatment,Intravenous Acetaminophen,34,124.0,58.26,SD
