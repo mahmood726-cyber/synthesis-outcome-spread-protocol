@@ -1,0 +1,198 @@
+{
+ "downloaded_local_time": "2026-12-17T18:18:09",
+ "api_version": {
+  "apiVersion": "2.0.5",
+  "dataTimestamp": "2026-12-17T10:00:07"
+ },
+ "endpoint": "https://clinicaltrials.gov/api/v2/studies",
+ "query": {
+  "filter.advanced": "AREA[DesignAllocation]RANDOMIZED AND AREA[StudyType]INTERVENTIONAL AND AREA[ArmGroupType]PLACEBO_COMPARATOR",
+  "aggFilters": "results:with",
+  "pageSize": 500,
+  "countTotal": "true",
+  "fields": "NCTId,BriefTitle,OfficialTitle,BriefSummary,DetailedDescription,ConditionsModule,DesignModule,ArmsInterventionsModule,SponsorCollaboratorsModule,OutcomeMeasuresModule,ConditionBrowseModule,InterventionBrowseModule"
+ },
+ "studies": 17944,
+ "files": {
+  "page_0000.json.gz": {
+   "sha256": "cf33b7f1f6dbf699b51d8ab55e5ce08bb923c136e1c5d5e9f6bc4c4f38d2e19e",
+   "bytes": 1774855,
+   "studies": 500
+  },
+  "page_0001.json.gz": {
+   "sha256": "9bc5a7c8667f35ee148b365c236830d2f92f08db6fdbaaaf575eca90128e989a",
+   "bytes": 1756051,
+   "studies": 500
+  },
+  "page_0002.json.gz": {
+   "sha256": "c6af0660af93421ac51d95a1966dfff328f8b11aeaacd80f9e384c2660955850",
+   "bytes": 1774013,
+   "studies": 500
+  },
+  "page_0003.json.gz": {
+   "sha256": "f4d08b99670102a85e969e4a1a6d591e53506a3c687ca618c14ac53276f8e59d",
+   "bytes": 1758107,
+   "studies": 500
+  },
+  "page_0004.json.gz": {
+   "sha256": "738c2ce418cef36d328a2b6594dcb7ba53d5fb378712349c6974940ff1b6248d",
+   "bytes": 1711889,
+   "studies": 500
+  },
+  "page_0005.json.gz": {
+   "sha256": "616b4e8c44a7eb1a757da6d7d53c91c7f96bb76c86a2b602e6c6ffa50a080c3a",
+   "bytes": 1805464,
+   "studies": 500
+  },
+  "page_0006.json.gz": {
+   "sha256": "351ddf9d27ef2d32fd05c6191cb93661ed2aeaf48d45429411056aa12240e1b3",
+   "bytes": 1890418,
+   "studies": 500
+  },
+  "page_0007.json.gz": {
+   "sha256": "bee6236626103728d77378802b9a7a86c9e014e604c362f792fd1d055dd03037",
+   "bytes": 1871395,
+   "studies": 500
+  },
+  "page_0008.json.gz": {
+   "sha256": "1b4e3c9beedf7b90730737a3f3646e6e49ce23b9815dec9b85d65fc786de3c3a",
+   "bytes": 1820865,
+   "studies": 500
+  },
+  "page_0009.json.gz": {
+   "sha256": "99cd0b668e3f9a3f3a61fae4a71924935bfb69c611feb5f993fcae328c241381",
+   "bytes": 1680868,
+   "studies": 500
+  },
+  "page_0010.json.gz": {
+   "sha256": "a2ace5dbdd1115ce9195f388a8bcc644fe7966ef932ccccb66a628142151b780",
+   "bytes": 1772228,
+   "studies": 500
+  },
+  "page_0011.json.gz": {
+   "sha256": "9e94a12a6bd186aeca5fd44cb27d7ce52d95f1fb4f55fdd428eca517c1cf63e6",
+   "bytes": 1939570,
+   "studies": 500
+  },
+  "page_0012.json.gz": {
+   "sha256": "f301347b8c43616b6945f5327fca85e5959c1fa7ebf2c5d35d29dc8db965a236",
+   "bytes": 1772653,
+   "studies": 500
+  },
+  "page_0013.json.gz": {
+   "sha256": "724e75a863fa75506aee118307a5f8c0a74ee95418a0eda609bec778f5b086d7",
+   "bytes": 1840966,
+   "studies": 500
+  },
+  "page_0014.json.gz": {
+   "sha256": "a9b45229e62303da82e0602529f95f39989144d548bc958c1ba0942a688a0e04",
+   "bytes": 1869284,
+   "studies": 500
+  },
+  "page_0015.json.gz": {
+   "sha256": "08b1442d0f5336660d48c20ccaae7f3387ef4b79eb55caa7870b703fc29cc354",
+   "bytes": 1813668,
+   "studies": 500
+  },
+  "page_0016.json.gz": {
+   "sha256": "d6ce49b29a4122249f59ff451029fbffd185103857aac94a2aadd62117bde1f4",
+   "bytes": 1707440,
+   "studies": 500
+  },
+  "page_0017.json.gz": {
+   "sha256": "69629c6e8b70a29f7dc3dfd84a87b90346b0b70ddf840330103005e1d5baed3a",
+   "bytes": 1833521,
+   "studies": 500
+  },
+  "page_0018.json.gz": {
+   "sha256": "51f2c7fc884b4b79cdaed0701f8a633a0cd1eeeb80090bfb3f8f47a195d66f8b",
+   "bytes": 1678319,
+   "studies": 500
+  },
+  "page_0019.json.gz": {
+   "sha256": "c6d424efc74ac2e228acf871f11957f53bc01cac701073049a4d485fb9461d7b",
+   "bytes": 1737887,
+   "studies": 500
+  },
+  "page_0020.json.gz": {
+   "sha256": "64711dff0bef116d9470086379ed48c3a0e32510eeddd3b3b4ed4bdae682c738",
+   "bytes": 1924651,
+   "studies": 500
+  },
+  "page_0021.json.gz": {
+   "sha256": "3213c467d77b5aac2ab865e2525bdcd5d812718f06ffdae752129b74b896ba97",
+   "bytes": 1811903,
+   "studies": 500
+  },
+  "page_0022.json.gz": {
+   "sha256": "0057c7fe4612eddce0a0463e609b94a1856dcfca5e0873428b3b7c0103ff64ec",
+   "bytes": 1761167,
+   "studies": 500
+  },
+  "page_0023.json.gz": {
+   "sha256": "e431c6e65c4a3bcb050f3576cf87d4eb22b8a4df9ef00ae6547b90080f3ee499",
+   "bytes": 1761951,
+   "studies": 500
+  },
+  "page_0024.json.gz": {
+   "sha256": "6392d65071aa03d7528074f49cbf34b925ef9170c71c87c606aba89abc1c4d33",
+   "bytes": 1659374,
+   "studies": 500
+  },
+  "page_0025.json.gz": {
+   "sha256": "1e70fad2f977dbfba11048174996137d13a8af2faf3f45f7208d74e4d3579785",
+   "bytes": 1703399,
+   "studies": 500
+  },
+  "page_0026.json.gz": {
+   "sha256": "9c95546151269b2b0895edb284f809d2c0fd5537eee54f7747428ba14221d02a",
+   "bytes": 1767777,
+   "studies": 500
+  },
+  "page_0027.json.gz": {
+   "sha256": "507d4dcc30f89df2fbc4668a8f90ad7964dfd552c966741baaa7b5346cc6cda1",
+   "bytes": 1704812,
+   "studies": 500
+  },
+  "page_0028.json.gz": {
+   "sha256": "140bae26063782f6c6ea57b9eda4865e8ab5006f97ed4da7f5f0ab291c7f1ed8",
+   "bytes": 1784840,
+   "studies": 500
+  },
+  "page_0029.json.gz": {
+   "sha256": "41d111dd7275d7ac7bf1add1098b8533723a92c9e987e114f093fc7cbea77761",
+   "bytes": 1730052,
+   "studies": 500
+  },
+  "page_0030.json.gz": {
+   "sha256": "bbaf73bae9061ad88923763c0938790776eccbe3635b1bb7e42f60f90f24961a",
+   "bytes": 1767967,
+   "studies": 500
+  },
+  "page_0031.json.gz": {
+   "sha256": "cbbd1d30c0ee4f21bd185122699df2a051e02b936523f7f5dcf6d867cb7aa945",
+   "bytes": 1810247,
+   "studies": 500
+  },
+  "page_0032.json.gz": {
+   "sha256": "66d375844c9d9f28aa8e64f7dccd783b2a31ca8433bf5bad68f3826dd8a7744f",
+   "bytes": 1690315,
+   "studies": 500
+  },
+  "page_0033.json.gz": {
+   "sha256": "1d2ad406ea0d672d9d14a776aae1c9b52aebc6eb42690fbbe67e64cbd3e0d947",
+   "bytes": 1743380,
+   "studies": 500
+  },
+  "page_0034.json.gz": {
+   "sha256": "0840d8be22ce1c861c172b60b8f1375ee875a1edc1accc1b0c8318d547ef3fc9",
+   "bytes": 1752767,
+   "studies": 500
+  },
+  "page_0035.json.gz": {
+   "sha256": "8125d6624d2ccb995511351972b8f398083896df6eb33d4c46b99e7935abeb94",
+   "bytes": 1381096,
+   "studies": 444
+  }
+ }
+}
